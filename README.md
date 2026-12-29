@@ -1,4 +1,4 @@
-# Axcentra Week 4 Capstone Project
+# Project
 
 ## Sales Data Analysis and Sales Prediction Using Machine Learning
 
@@ -36,4 +36,4 @@ This project focuses on analyzing financial sales data, identifying business ins
 - Project Report
 
 ### Internship
-Data Analyst Internship – Axcentra
+Data Analyst Internship 
